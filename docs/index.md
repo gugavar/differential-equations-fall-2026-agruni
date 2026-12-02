@@ -17,6 +17,14 @@
 
 ---
 
+### ლექცია 21/22 — დელტა ფუნცქია, იმპულსური მახასიათებელი, ტრანსფერ ფუნქცია
+
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/13HYGNHpS3RyxFnUQQmUrp06YtqsOSHm8/view?usp=drive_link)
+- 📝 დავალება: წიგნიდან [1] — Fundamentals of Differential Equations. ლაპლასის გარდაქმნა: თავები 7.8, 7.9, 7.10.
+  - თავი 7.8: 3, 4, 29, 30, 31, 32;
+  - თავი 7.9: 7, 9, 11, 18, 19, 20, 29, 30, 35;
+  - თავი 7.10: 5, 10, 13, 15, 20, 21, 23, 24.
+
 - 📚 წინა წლების მეორე შუალედური გამოცდები: [1](https://drive.google.com/file/d/1LKWN6vPDTkVgZWNDYkIzU7t8r5yM_7bU/view?usp=drive_link); [2](https://docs.google.com/document/d/1eMS39_Wq3zHAL7oYVflxcuWNnCVxxjSy/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link);
 
 ### ლექცია 19/20 — ლაპლასის გარდაქმნა და საწყის პირობებიანი ამოცანები
