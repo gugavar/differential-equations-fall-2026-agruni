@@ -17,6 +17,8 @@
 
 ---
 
+- 📚 კიდევ ორი მეორე შუალედური გამოცდის ნიმუში: [1](https://docs.google.com/document/d/1EFsMLUyz2hsjm235_l7dpXDE2E1nSkTG/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2](https://docs.google.com/document/d/1vowqI7FAbyo3a6Ltom1Rijz6jKnd8ETV/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link);
+
 ### ლექცია 21/22 — დელტა ფუნცქია, იმპულსური მახასიათებელი, ტრანსფერ ფუნქცია
 
 - 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/13HYGNHpS3RyxFnUQQmUrp06YtqsOSHm8/view?usp=drive_link)
