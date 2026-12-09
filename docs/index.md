@@ -17,6 +17,17 @@
 
 ---
 
+
+- 📚 [2026 წლის მეორე შუალედური (freeuni)](https://docs.google.com/document/d/1WbJo0biqPG7rZJfd_2mS7nZI3aEbb8cn/edit?usp=drive_link&ouid=110148669605332798451&rtpof=true&sd=true)
+
+### ლექცია 25/26 — ერთგვაროვანი წრფივი სისტემები: რეალური და კომპლექსური ფესვების შემთხვევა
+
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/18XL8KpWWEtZrY6n6tEQtsYWvI9DQFrBL/view?usp=drive_link)
+- 📝 დავალება: წიგნიდან [1] — Fundamentals of Differential Equations:
+  - წრფივი სისტემები: გვერდი 543: 1, 2, 3, 5, 6, 8, 14, 16, 19, 20, 21, 22;
+  - ერთგვაროვანი წრფივი სისტემები: თავი 9.5, გვერდები 553–556, ნომრები: 1, 3, 5, 6, 7, 25, 26, 32, 33, 35, 36, 45, 46, 50;
+  - კომპლექსური საკუთარი მნიშვნელობები: თავი 9.6, გვერდები 559–560, ნომრები: 1, 2, 10, 14, 19, 20, 21, 22.
+
 - 📚 კიდევ ორი მეორე შუალედური გამოცდის ნიმუში: [1](https://docs.google.com/document/d/1EFsMLUyz2hsjm235_l7dpXDE2E1nSkTG/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2](https://docs.google.com/document/d/1vowqI7FAbyo3a6Ltom1Rijz6jKnd8ETV/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link);
 
 ### ლექცია 21/22 — დელტა ფუნცქია, იმპულსური მახასიათებელი, ტრანსფერ ფუნქცია
