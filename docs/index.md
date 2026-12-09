@@ -22,7 +22,7 @@
 
 ### ლექცია 25/26 — ერთგვაროვანი წრფივი სისტემები: რეალური და კომპლექსური ფესვების შემთხვევა
 
-- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/18XL8KpWWEtZrY6n6tEQtsYWvI9DQFrBL/view?usp=drive_link)
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1ee8HGwAUmzlUQ7YCD5-RXqDFCkBiJ5eA/view?usp=drive_link)
 - 📝 დავალება: წიგნიდან [1] — Fundamentals of Differential Equations:
   - წრფივი სისტემები: გვერდი 543: 1, 2, 3, 5, 6, 8, 14, 16, 19, 20, 21, 22;
   - ერთგვაროვანი წრფივი სისტემები: თავი 9.5, გვერდები 553–556, ნომრები: 1, 3, 5, 6, 7, 25, 26, 32, 33, 35, 36, 45, 46, 50;
